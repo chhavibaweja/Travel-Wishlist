@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dream Travel Wishlist</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header>
+    <h1>Dream Travel Wishlist ✈️</h1>
+    <button id="addBtn">+ Add Destination</button>
+  </header>
+
+  <div class="container"></div>
+  <div id="cardContainer"></div>
+  </div>
+
+  <!-- Modal for Adding/Editing -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span id="closeModal" class="close">&times;</span>
+      <h2 id="modalTitle">Add Destination</h2>
+      <form id="destinationForm">
+        <label for="place">Destination Name</label>
+        <input type="text" id="place" required />
+
+        <label for="itinerary">Itinerary</label>
+        <textarea id="itinerary" rows="6" required></textarea>
+
+        <div class="button-row">
+          <button type="submit" class="save-btn">Save</button>
+          <button type="button" class="cancel-btn" id="cancelBtn">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal for Viewing Full Itinerary -->
+  <div id="viewModal" class="modal">
+    <div class="modal-content view-modal-content">
+      <span id="closeViewModal" class="close">&times;</span>
+      <h2 id="viewPlace"></h2>
+      <p style="white-space: pre-wrap;" id="viewItinerary"></p>
+      <button class="back-btn">← Back</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
